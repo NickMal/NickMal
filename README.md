@@ -1,5 +1,5 @@
 # Nikolay Malyshev
 
-QA Engineer.
+Backend/AI engineer. Assistants API migrations.
 
 [LinkedIn](https://www.linkedin.com/in/nickmalyshev/)
